@@ -10,19 +10,16 @@ public class Personaje {
     private Arma armaPersonaje;
     private boolean vivo = true;
 
+    public Personaje(String nombre, int vida, int fuerza, int agilidad) {
+        this(nombre, vida, fuerza, agilidad, null);
+    }
+
     public Personaje(String nombre, int vida, int fuerza, int agilidad, Arma armaPersonaje) {
         this.setNombre(nombre);
         this.setVida(vida);
         this.setFuerza(fuerza);
         this.setAgilidad(agilidad);
         this.setArma(armaPersonaje);
-    }
-
-    public Personaje(String nombre, int vida, int fuerza, int agilidad) {
-        this.nombre = nombre;
-        this.vida = vida;
-        this.fuerza = fuerza;
-        this.agilidad = agilidad;
     }
 
     public Arma getArma() {
@@ -92,8 +89,7 @@ public class Personaje {
                 //quitar durabilidad
                 duraActual--;
                 this.armaPersonaje.setDura(duraActual);
-            }
-            else {
+            } else {
                 damageActual = this.getFuerza();
             }
 
