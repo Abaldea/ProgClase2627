@@ -47,4 +47,7 @@ el triángulo verde que aparece a su izquierda.
 
 ## Licencia
 
-[GNU GPL v03]. Consulta el fichero `LICENSE`.
+Este código se distribuye bajo la licencia **GNU GPL v3.0 o posterior**.
+Puedes usarlo, modificarlo y compartirlo; si distribuyes una versión modificada,
+debe publicarse también bajo la GPL y con su código fuente.
+Consulta el fichero `LICENSE`.
