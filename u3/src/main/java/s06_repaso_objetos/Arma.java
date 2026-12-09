@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Manuel J. Abaldea
-package s6_repaso_objetos;
+package s06_repaso_objetos;
 
 public class Arma {
     private String nombre;
