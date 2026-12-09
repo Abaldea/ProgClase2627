@@ -1,0 +1,17 @@
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Maven
+target/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Secretos y datos locales
+.env
+*.key
+*.pem
+datos_privados/
