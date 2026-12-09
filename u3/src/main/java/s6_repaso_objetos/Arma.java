@@ -12,7 +12,6 @@ public class Arma {
         this.setNombre(nombre);
         this.setDura(dura);
         this.setDamage(damage);
-        this.setRota(false);
     }
 
     public String getNombre() {
@@ -28,7 +27,12 @@ public class Arma {
     }
 
     public void setDura(int dura) {
-        this.dura = dura;
+        if (dura <= 0) {
+            this.dura = 0;
+            this.setRota(true);
+        } else {
+            this.dura = dura;
+        }
     }
 
     public int getDamage() {
