@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Manuel J. Abaldea
 package s7_ej13_figura;
 
 public class Figura {
