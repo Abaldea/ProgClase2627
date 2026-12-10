@@ -10,6 +10,10 @@ package s06_repaso_objetos;
 
 public class Principal {
     static void main() {
+        double pi = Math.PI;
+
+        int max = Integer.MAX_VALUE;
+
         Arma a1 = new Arma("Hacha macabra", 80, 10);
         System.out.println(a1);
 
